@@ -8,10 +8,18 @@ import {
     getUserSalesChart,
 } from '@/services/report.service';
 
-export const useCompanyAccount = (enabled = true) => {
-    return useQuery({ queryKey: ['companyAccount'], queryFn: getCompanyAccount, enabled });
-};
+// export const useCompanyAccount = (enabled = true) => {
+//     return useQuery({ queryKey: ['companyAccount'], queryFn: getCompanyAccount, enabled });
+// };
 
+export const useCompanyAccount = (enabled = true) => {
+    return useQuery({
+        queryKey: ['companyAccount'],
+        queryFn: getCompanyAccount,
+        enabled,
+        refetchInterval: 30_000,
+    });
+};
 export const useAllTransactions = (params) => {
     return useQuery({ queryKey: ['allTransactions', params], queryFn: () => getAllTransactions(params) });
 };
