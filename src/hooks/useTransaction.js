@@ -17,6 +17,7 @@ export const useSendTransaction = () => {
         onSuccess: () => {
             queryClient.invalidateQueries({ queryKey: ['wallet'] });
             queryClient.invalidateQueries({ queryKey: ['myTransactions'] });
+             queryClient.invalidateQueries({ queryKey: ['companyAccount'] });
             toast.success('Payment sent successfully!');
         },
     });
