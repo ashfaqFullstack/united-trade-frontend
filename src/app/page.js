@@ -6,7 +6,7 @@ import Navbar from "../components/Home/Navbar";
 import ServicesBarterSection from "../components/Home/Services";
 import TrustSection from "../components/Home/Trust";
 import WhyUsSection from "../components/Home/WhyUsSection";
-
+import VideoShowcase from "../components/VideoShowcase";
 
 export default function Home() {
   return (
@@ -14,6 +14,7 @@ export default function Home() {
       <Navbar />
       <Hero />
       <HowItWorks />
+      <VideoShowcase />
       <BenefitsSection />
       <WhyUsSection />
       <ServicesBarterSection />
