@@ -18,7 +18,7 @@ export default function VideoShowcase() {
               Reliable sourcing, transparent pricing and on-time delivery —
               discover how we help your business reach new markets with confidence.
             </p>
-            <a href="#contact" className="vs__cta">Get a Free Quote</a>
+           
           </div>
 
          <VideoCard
