@@ -1,12 +1,6 @@
 "use client"
 import { useRef, useState } from "react";
 
-function driveToDirect(url) {
-  const match = url.match(/\/d\/([a-zA-Z0-9_-]+)/) || url.match(/[?&]id=([a-zA-Z0-9_-]+)/);
-  if (!match) return url; // agar Drive link nahi hai to waisa hi return
-  return `https://drive.usercontent.google.com/download?id=${match[1]}&export=download&confirm=t`;
-}
-
 export default function VideoCard({ src, poster, ratio = "16 / 9", className = "" }) {
   const videoRef = useRef(null);
   const [playing, setPlaying] = useState(false);
@@ -41,7 +35,7 @@ export default function VideoCard({ src, poster, ratio = "16 / 9", className = "
    <video
   ref={videoRef}
   className="vc__video"
-  src={driveToDirect(src)}
+  src={src}
   poster={poster}
   muted
   loop
