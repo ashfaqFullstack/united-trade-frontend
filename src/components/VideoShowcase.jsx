@@ -22,7 +22,7 @@ export default function VideoShowcase() {
           </div>
 
          <VideoCard
-  src="https://drive.google.com/file/d/1gvQfaNCHMwS_FyNkJrlt2PPVlqZ0108J/view?usp=drive_link"
+  src="https://res.cloudinary.com/dvouucusn/video/upload/v1795886151/vertical_ukkqs9.mp4"
   ratio="9 / 16"
   className="vs__vertical"
 />
@@ -30,7 +30,7 @@ export default function VideoShowcase() {
 
         {/* Row 2: Full width video */}
       <VideoCard
-  src="https://drive.google.com/file/d/1VJ2jkn9A70PsQwcr87AUsZGCJPn9dEzE/view?usp=drivesdk"
+  src="https://res.cloudinary.com/dvouucusn/video/upload/v1795886043/wide_gfdtsd.mp4"
   ratio="16 / 9"
   className="vs__wide"
 />
